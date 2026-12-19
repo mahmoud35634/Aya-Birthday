@@ -52,7 +52,7 @@ const SITE = {
   teaserOnFocus: false, // plays a few quiet seconds of your first chapter's song the moment she taps the password field
   teaserVolume: 0.22,
   teaserSeconds: 4000,
-  letterMusic: "music/letter-instrumental.mp3", // a quiet track that plays softly while the birthday letter is open. Leave "" to skip.
+  letterMusic: "music/medhat.mp3", // a quiet track that plays softly while the birthday letter is open. Leave "" to skip.
   letterMusicVolume: 0.3,
   onThisDayLead: "On this day, last year…", // shown on Home when today's month matches a chapter from exactly one year ago
   toBeContinuedText: "To be continued… there are so many more chapters we haven't written yet ♥"
