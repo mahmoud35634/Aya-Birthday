@@ -116,7 +116,7 @@ const CHAPTERS = [
     date: "May 2026", title: "شهر الانتظار", text: "من هنا معتبر نفسي علاقتنا طلعت رسمي فهمي نظمي للعيلة بعد مقابلات وانتظار كتير في فتره الجبس",
     photos: [
       {src:"images/April-26/Cin.jpg",caption:"من أحلي الايام معاكى بعيدا عن أنها قبل الكسر بيوم  بس بحبه"},
-      {src:"images/April-26/Sushi.jpg",caption:"الاكل الحرام طعمه احلي من الشئ ده"},
+      {src:"images/April-26/Sushi.jpg",caption:"الأكل الحرام طعمه احلي من الشئ ده"},
       {src:"images/April-26/tnmr.jpg",caption:"متنمره بس بحبك بعيدا بس كنت مبسوط انك كنتي موجوده"}
 
     ],
