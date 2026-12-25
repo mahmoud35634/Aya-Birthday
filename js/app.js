@@ -5,7 +5,7 @@
 const SITE = {
   password: "66",
   birthday: "2026-12-26T00:00:00+02:00", // midnight 26 Dec, Egypt time (UTC+2)
-  previewMode: true,
+  previewMode: false,
   // true bypasses the birthday wait; keep false for the real release
   // DEBUG: open this file as yourfile.html?page=story (or about / gallery / surprise / home)
   // and the gate + cover + countdown are skipped so you land straight on that page,
@@ -115,7 +115,7 @@ const CHAPTERS = [
       {src:"images/April-26/tnmr.jpg",caption:"متنمره بس بحبك بعيدا بس كنت مبسوط انك كنتي موجوده"}
 
     ],
-    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+    music: {src:"music/اصابك عشق.mp3",title:"اصابك عشق"}
   },
     {
     date: "May 2026", title: "شهر الانتظار", text: "من هنا معتبر نفسي علاقتنا طلعت رسمي فهمي نظمي للعيلة بعد مقابلات وانتظار كتير في فتره الجبس",
