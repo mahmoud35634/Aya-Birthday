@@ -197,12 +197,6 @@ const CHAPTERS = [
 
     ],
     music: {src:"music/gnat.mp3",title:"بحبك يا حياتي"}
-  },
-  
-  {
-    date: "26 December 2026", title: "Today, your day", text: "Write about today here.",
-    photos: [{src:"images/3-a.jpg",caption:""},{src:"images/3-b.jpg",caption:""}],
-    music: {src:"music/song3.mp3",title:"Happy birthday, my love"}
   }
 ];
 SITE.pages = {
