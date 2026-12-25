@@ -3,7 +3,7 @@
    Keep images/ music/ and video/ folders beside this HTML file.
    ===================================================================== */
 const SITE = {
-  password: "66",
+  password: "1312026",
   birthday: "2026-12-26T00:00:00+02:00", // midnight 26 Dec, Egypt time (UTC+2)
   previewMode: false,
   // true bypasses the birthday wait; keep false for the real release
