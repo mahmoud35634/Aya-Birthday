@@ -118,20 +118,20 @@ const CHAPTERS = [
       {src:"images/May-26/best.jpg",caption:"انا فاكر الصوره دي دي نفس الوقت كنت ببحاول اشوف حد يفكلي الجبس"},
       {src:"images/May-26/best2.jpg",caption:"انا اول مره اشوف القمر في صوره من غير ما عيني توجعني"}
     ],
-    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+    music: {src:"music/اغنية وجع الهوي.mp3",title:"انتي حلوة "}
   },
     {
-    date: "Jun 2026", title: "اهااااااا هنا سأسكت طويلا , احتراما وتقديرا لهذا الجمال", text: "",
+    date: "Jun 2026", title: "اهااااااا هنا سأسكت طويلا , احتراما وتقديرا لهذا الجمال", text: "شهر لا كلام يقدر يعبر عن احساسي فيه كان عامل ازاي بس اللي عارفه اني حسيت اني مقرب من حلمي ",
     photos: [
       {src:"images/Jun-26/engage.jpg",caption : "اللحظه اللي ادركت بعديها ان انا عديت معاكي  بخطوات عمري لو تخيلت انها كانت بتحصل بالسرعه دي والتغيير المفاجأ اللي حسيت بيه بعديها مفيش احساس يوصف احساسي بيكي بعديها"},
       {src:"images/Jun-26/gamil.jpg",caption:"مش مبالغة والله بس ده من احلي ايام حياتي "},
       {src:"images/Jun-26/katb.jpg",caption:"كان تارجتي في الحياه واحنا كما علي وشك الخدوبة ان اعمل خطوبتي قبل كتب كتاب البني ادميت دول وكان الحمد لله "},
      {src:"images/Jun-26/discuss.jpg",caption:"البني ادم بطبيعته اكتر حاجه بيبقي فرحان بيها يبقي فرحان لنجاحه بس بجد انا كان عندي كمية فرحة بيكي وبشغلك كأن انا اللي كان مشروعي عمري ما تخيلت اني افرح لحد غير يكده ساعتها عرفت انك انتي نفسي وروحي" }
     ],
-    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+    music: {src:"music/sawa.mp3",title:"سوا سوا العمر كله"}
   },
     {
-    date: "Jul 2026", title: "", text: "",
+    date: "Jul 2026", title: "بحبك", text: "الشهر اللي بعد الخطوبة ده احلي احساس كأني ملكت كل حاجه مع حبيبي اللي عايز اكمل معاه",
     photos: [
       {src:"images/Jul-26/book.jpg",caption:"من احلي الصور اللي بحبها"},
       {src:"images/Jul-26/she.jpg",caption:"ده الوش االوحيد اللي ليه الحق انه يخش في حياتي"},
@@ -139,10 +139,10 @@ const CHAPTERS = [
       {src:"images/Jul-26/qla3a.jpg",caption:"من الايام اللي حسيت فيها بإنبساطك باليوم"}
 
     ],
-    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+    music: {src:"music/maak.mp3",title:"انا معاك من الليلة اول مره نسممعها سوا في مشروع كفر الدوار بعد يوم القلعه"}
   },
       {
-    date: "Aug 2026", title: "", text: "",
+    date: "Aug 2026", title: "شهر الخروجات اعتقد", text: "بقولك اي انا بجد بحبك ونفسي العمر كله سوا ومشوفش فيكي اي حاجه وحشه طول عمري اتمني اني يوم ما تجوز اتجوز حد بحبها وتحبني بس متخيلتش اني لو هحب هحبك كده انتي بنوتي الحلوة و صاحبتي وحبيبتي  وزوجتي اللي اتمني اعيش معاها العمر كله",
     photos: [
       {src:"images/Aug/ayaaa.jpg",caption:"تحففففففففففففففففففه"},
       {src:"images/Aug/sea.jpg",caption:"معتقدتش اني في حاجه ممكن تبسطي غير وجودك جنبي بأبسط الاشياء"},
@@ -150,10 +150,10 @@ const CHAPTERS = [
       {src:"images/Aug/sea2.jpg",caption:"الصورة غريبة بس بحبها اوي"},
    {src:"images/Aug/sanda.jpg",caption:"انا بحبك اوي يا حبيبي "},
     ],
-    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+    music: {src:"music/mofadel.mp3",title:"هتفضلي المفضل لقلبي"}
   },
       {
-    date: "sep 2026", title: "", text: "",
+    date: "sep 2026", title: "من احلي الشهور سوا", text: "من تخرجك للقاهرة لعيد ميلادي انتي كل الايام معاكي احلي ايام بعيشها اتمني فيوم من الايام متجيش علي احساسي عشان بجد انا بموت فيكي ",
     photos: [
       {src:"images/Sep/dress.jpg",caption:"والله زي القمر "},
       {src:"images/Sep/flowers.jpg",caption:"ده بجد"},
@@ -163,10 +163,10 @@ const CHAPTERS = [
   {src:"images/Sep/birth.jpg",caption:"شكرا علي حاجه في اليوم ده ومتضايقيش لحظه اني اعمل في احساس وحش ليكي اكيد مكنتش اقصد اذيكي بس انا فعلا بحبك اوي"}
 
     ],
-    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+    music: {src:"music/makany.mp3",title:"المكان اللي اتمني ارجعله طول عمري "}
   },
       {
-    date: "Oct 2026", title: "", text: "",
+    date: "Oct 2026", title: "من اغرب الشهور اللي عدت عليا لان كان فيه اسبوع من اسوا الاسابيع لان حته مني مكنتش معايا هنا ادركت اني بحبك اوي بجد ", text: "",
     photos: [
       {src:"images/Oct-26/sea2.jpg",caption:"من احلي الايام اللي بحبها"},
       {src:"images/Oct-26/cinema.jpg",caption:"كل يوم معاكي بيبقي احلي من اللي قبله"},
@@ -174,10 +174,10 @@ const CHAPTERS = [
       {src:"images/Oct-26/falki.jpg",caption:"العوده من بعد الغياب"}
 
     ],
-    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+    music: {src:"music/awadek.mp3",title:"اوعدك وانت بعيد تفضل حبيبي تفضل حبييي اه "}
   },
       {
-    date: "Nov 2026", title: "", text: "",
+    date: "Nov 2026", title: "نور عيني", text: "الفتره دي انتي تعبتي فيها قد اي كنت خايف عليكي وحاسس اني حته جوايا تعبان فيها بس يا حبييي اتمني تاخدي بالك علي نفسك ياريت عشان انا بخاف عليكي اوي ",
     photos: [
       {src:"images/Nov-26/green.jpg",caption:"من احلي الصور اللي بحبها"},
       {src:"images/Nov-26/ayaa.jpg",caption:"تحققفففففففففففففففه"},
@@ -187,7 +187,7 @@ const CHAPTERS = [
     music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
   },
         {
-    date: "Dec 2026", title: "", text: "",
+    date: "Dec 2026", title: "شهر حلو اوي بالنسبالي ", text: "الشهر ده اللي جبت فيه الشقه من بدايته حلو ونهايته اكيد حلو لان يوم  26 ديسمبر الساعه 10 بليل اتولد قلبي وروحي ونور عيني القلب اللي عمري محطيت توقعات ان يبقي في حاجه ما بينا بس بجد انتي احلي صدفه عشان عرفت علي ايدك الحب ",
     photos: [
       {src:"images/Dec-26/key.jpg",caption:"احلي احساس حسيته كأني عملت حاجه صح في حياتي"},
       {src:"images/Dec-26/cinema.jpg",caption:"بحب اشوفك يا حبيبي"},
@@ -196,7 +196,7 @@ const CHAPTERS = [
 
 
     ],
-    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+    music: {src:"music/gnat.mp3",title:"بحبك يا حياتي"}
   },
   
   {
