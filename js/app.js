@@ -105,7 +105,7 @@ const CHAPTERS = [
   {
     date: "April 2026", title: "شهر الأفلمنات كلها والعوائق حرفيا", text: "يمكن ده من اصعب الفترات اللي عدت عليا واكتر فتره كنت مكتئب فيها بس مفيش حاجه كانت بتهديني غير وجودك فيها كل يوم فيها ",
     photos: [
-      {src:"images/April-26/Cin.jpg",caption:"من أحلي الايام معاكى بعيدا عن أنها قبل الكسر بيوم  بس بحبه"},
+      {src:"images/April-26/cin.jpg",caption:"من أحلي الايام معاكى بعيدا عن أنها قبل الكسر بيوم  بس بحبه"},
       {src:"images/April-26/Sushi.jpg",caption:"الاكل الحرام طعمه احلي من الشئ ده"},
       {src:"images/April-26/tnmr.jpg",caption:"متنمره بس بحبك بعيدا بس كنت مبسوط انك كنتي موجوده"}
 
@@ -168,9 +168,9 @@ const CHAPTERS = [
       {
     date: "Oct 2026", title: "من اغرب الشهور اللي عدت عليا لان كان فيه اسبوع من اسوا الاسابيع لان حته مني مكنتش معايا هنا ادركت اني بحبك اوي بجد ", text: "",
     photos: [
-      {src:"images/Oct-26/sea2.jpg",caption:"من احلي الايام اللي بحبها"},
+      {src:"images/Oct-26/SEA2.jpg",caption:"من احلي الايام اللي بحبها"},
       {src:"images/Oct-26/cinema.jpg",caption:"كل يوم معاكي بيبقي احلي من اللي قبله"},
-      {src:"images/Oct-26/aswan.jpg",caption:"هنا بنتي وحبيبتي كانت مسافره وبعيده عن قلبي"},
+      {src:"images/Oct-26/Aswan.jpg",caption:"هنا بنتي وحبيبتي كانت مسافره وبعيده عن قلبي"},
       {src:"images/Oct-26/falki.jpg",caption:"العوده من بعد الغياب"}
 
     ],
@@ -180,7 +180,7 @@ const CHAPTERS = [
     date: "Nov 2026", title: "نور عيني", text: "الفتره دي انتي تعبتي فيها قد اي كنت خايف عليكي وحاسس اني حته جوايا تعبان فيها بس يا حبييي اتمني تاخدي بالك علي نفسك ياريت عشان انا بخاف عليكي اوي ",
     photos: [
       {src:"images/Nov-26/green.jpg",caption:"من احلي الصور اللي بحبها"},
-      {src:"images/Nov-26/ayaa.jpg",caption:"تحققفففففففففففففففه"},
+      {src:"images/Nov-26/ayaaa.jpg",caption:"تحققفففففففففففففففه"},
       {src:"images/Nov-26/green2.jpg",caption:"لا بحبك  "}
 
     ],
@@ -212,7 +212,7 @@ SITE.pages = {
   gallery: {title:"Gallery",sub:"Every picture, one place"}
 };
 const ABOUT = {
-  photo:"images/sssss/aya.jpg",
+  photo:"images/sssss/Aya.jpg",
   intro:"Write about Aya here. Who she is, what makes her special, and what she means to you.\n\nYou can write more than one paragraph.",
   facts:[["Birthday","26 December"],["Favourite colour","أبيض علي الأبيض"],["Favourite song","الصراحة اي أغنية بتحبيها"],["Her superpower","تلقائية وطيبة قلبها"],["Her smile","بتخلي كل حاجة حلوة"],["Her laugh","بتخلي كل حاجة مضحكة"]],
   reasons:[
@@ -353,7 +353,6 @@ function makePhotoButton(ph,list,index){
   img.alt=ph.caption||'Photo';
   img.loading='lazy';
   img.decoding='async';
-  img.fetchPriority='low';
   img.src=ph.src;
   img.onerror=()=>{
     b.className='photo empty';
@@ -379,12 +378,6 @@ function makePhotoButton(ph,list,index){
    or the left/right arrow keys. A single global resize listener (debounced with
    requestAnimationFrame) keeps every open carousel correctly measured without attaching
    a resize observer per chapter. */
-const carousels=[];
-let carouselResizeRAF=null;
-addEventListener('resize',()=>{
-  if(carouselResizeRAF)cancelAnimationFrame(carouselResizeRAF);
-  carouselResizeRAF=requestAnimationFrame(()=>carousels.forEach(fn=>fn()));
-});
 function initCarousel(root){
   const track=root.querySelector('.carousel-track');
   const slides=[...track.children];
@@ -471,8 +464,13 @@ function initCarousel(root){
     else if(e.key==='ArrowRight'){e.preventDefault();goTo(index+1);}
   });
 
-  measure();render(false);
-  carousels.push(()=>{measure();render(false);});
+  // Re-measure only when this carousel's width changes (also when its page becomes visible).
+  let lastWidth=0;
+  new ResizeObserver(([entry])=>{
+    const w=entry.contentRect.width;
+    if(!w||w===lastWidth)return;
+    lastWidth=w;measure();render(false);
+  }).observe(viewport);
 }
 
 const monthTabs=$('monthTabs'),tabButtons=[];
@@ -717,13 +715,15 @@ $('gateForm').onsubmit=e=>{
 })();
 
 /* Floating hearts and heart bursts */
-const cv=$('hearts'),cx=cv.getContext('2d');let W,H,parts=[];const resize=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight;};resize();addEventListener('resize',resize);const colors=['#e9b7bd','#c9737f','#dcb98a'];
+const cv=$('hearts'),cx=cv.getContext('2d');let W,H,parts=[];const resize=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight;};resize();addEventListener('resize',()=>{if(innerWidth!==W||Math.abs(innerHeight-H)>150)resize();});const colors=['#e9b7bd','#c9737f','#dcb98a'];
 function spawn(x,y,burstMode){parts.push({x,y,s:8+Math.random()*14,vx:burstMode?(Math.random()-.5)*7:(Math.random()-.5)*.3,vy:burstMode?-Math.random()*7-1:-(.3+Math.random()*.6),a:burstMode?1:.15+Math.random()*.25,life:burstMode?120:Infinity,burst:burstMode,c:colors[Math.floor(Math.random()*colors.length)]});}
 function burst(x,y,n){for(let i=0;i<n;i++)spawn(x,y,true);}
 function heart(p){cx.save();cx.translate(p.x,p.y);cx.scale(p.s/20,p.s/20);cx.globalAlpha=p.a;cx.fillStyle=p.c;cx.beginPath();cx.moveTo(0,6);cx.bezierCurveTo(-14,-4,-8,-16,0,-8);cx.bezierCurveTo(8,-16,14,-4,0,6);cx.fill();cx.restore();}
 const maxAmbientHearts=matchMedia('(max-width:640px)').matches?14:22;
 let heartsRAF=null;
-function loop(){cx.clearRect(0,0,W,H);if(parts.length<maxAmbientHearts&&Math.random()<.03)spawn(Math.random()*W,H+20,false);parts=parts.filter(p=>p.y>-30&&p.life>0);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.burst){p.vy+=.15;p.life--;p.a=Math.max(0,p.life/120);}heart(p);});heartsRAF=requestAnimationFrame(loop);}
+function loop(){cx.clearRect(0,0,W,H);
+  // No floating hearts on the photo-heavy pages, so scrolling stays smooth.
+  if((view==='story'||view==='gallery')&&!parts.some(p=>p.burst)){parts=[];heartsRAF=requestAnimationFrame(loop);return;}if(parts.length<maxAmbientHearts&&Math.random()<.03)spawn(Math.random()*W,H+20,false);parts=parts.filter(p=>p.y>-30&&p.life>0);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.burst){p.vy+=.15;p.life--;p.a=Math.max(0,p.life/120);}heart(p);});heartsRAF=requestAnimationFrame(loop);}
 const heartsReduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!heartsReduceMotion)heartsRAF=requestAnimationFrame(loop);
 // Pause the canvas animation while the tab is hidden — nothing is visibly lost, and it

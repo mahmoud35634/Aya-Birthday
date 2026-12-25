@@ -57,3 +57,12 @@ canvas#hearts{position:fixed;inset:0;pointer-events:none;z-index:0}main,header,f
 .carousel.single{padding:0}
 .carousel.single .car-nav,.carousel.single .car-dots,.carousel.single .car-count{display:none}
 @media(max-width:640px){.carousel{padding:0 .2rem}.carousel .slide{flex-basis:84%}.car-nav{display:none}}
+
+/* ===== Smooth scrolling fixes ===== */
+.chapter{content-visibility:visible;contain-intrinsic-size:none;scroll-margin-top:5rem}
+.mosaic .photo{content-visibility:visible}
+.carousel-track{will-change:auto}
+.carousel .slide{box-shadow:0 6px 16px rgba(0,0,0,.35)}
+/* blur effects are expensive to repaint while scrolling */
+.nav,.player,.photo .vid-badge span{backdrop-filter:none}
+.nav{background:rgba(27,16,32,.96)}
