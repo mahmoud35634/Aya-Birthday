@@ -66,3 +66,13 @@ canvas#hearts{position:fixed;inset:0;pointer-events:none;z-index:0}main,header,f
 /* blur effects are expensive to repaint while scrolling */
 .nav,.player,.photo .vid-badge span{backdrop-filter:none}
 .nav{background:rgba(27,16,32,.96)}
+
+/* ===== Birthday card: photo + handwritten dates ===== */
+.letter{position:relative}
+.letter.open{max-height:2600px}
+.letter>span{position:relative;z-index:1}
+.card-dates{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-around;padding:1.5rem;pointer-events:none;font-family:'Caveat',cursive;font-style:normal;font-size:clamp(2rem,8vw,3rem);color:var(--gold);opacity:.18;white-space:nowrap}
+.card-dates span{display:block;transform:rotate(-6deg)}
+.card-dates span:nth-child(even){text-align:right}
+.card-photo{position:relative;z-index:1;width:min(100%,300px);margin:0 auto 1.8rem;padding:.6rem .6rem 1.8rem;background:var(--ivory);border-radius:4px;box-shadow:0 14px 34px rgba(0,0,0,.45);transform:rotate(-2deg)}
+.card-photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}

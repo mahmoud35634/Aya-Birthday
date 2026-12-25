@@ -184,7 +184,7 @@ const CHAPTERS = [
       {src:"images/Nov-26/green2.jpg",caption:"لا بحبك  "}
 
     ],
-    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+    music: {src:"music/bet.mp3",title:"بتوحشيني"}
   },
         {
     date: "Dec 2026", title: "شهر حلو اوي بالنسبالي ", text: "الشهر ده اللي جبت فيه الشقه من بدايته حلو ونهايته اكيد حلو لان يوم  26 ديسمبر الساعه 10 بليل اتولد قلبي وروحي ونور عيني القلب اللي عمري محطيت توقعات ان يبقي في حاجه ما بينا بس بجد انتي احلي صدفه عشان عرفت علي ايدك الحب ",
@@ -225,7 +225,12 @@ $('heroTitle').textContent = SITE.heroTitle;
 $('heroText').textContent = SITE.heroText;
 $('finaleTitle').textContent = SITE.finaleTitle;
 $('footer').textContent = SITE.footer + " ♥";
-$('letter').innerHTML = '<span class="to"></span><span class="body"></span><span class="sign"></span>';
+// Card photo and the handwritten dates behind the text (change them here)
+const CARD_PHOTO = 'images/Dec-25/dec1.jpg';
+const CARD_DATES = ['30 . 11 . 2025', 'January 2026', 'June 2026', '26 . 12 . 2026'];
+$('letter').innerHTML = '<div class="card-dates" aria-hidden="true"></div><figure class="card-photo"><img alt="" loading="lazy"></figure><span class="to"></span><span class="body" dir="auto"></span><span class="sign"></span>';
+$('letter').querySelector('.card-photo img').src = CARD_PHOTO;
+CARD_DATES.forEach(d => { const s = document.createElement('span'); s.textContent = d; $('letter').querySelector('.card-dates').appendChild(s); });
 $('letter').querySelector('.to').textContent = SITE.cardTo;
 $('letter').querySelector('.sign').textContent = SITE.signature;
 document.title = SITE.names;
