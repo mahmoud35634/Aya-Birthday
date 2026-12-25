@@ -213,7 +213,7 @@ SITE.pages = {
 };
 const ABOUT = {
   photo:"images/sssss/Aya.jpg",
-  intro:"Write about Aya here. Who she is, what makes her special, and what she means to you.\n\nYou can write more than one paragraph.",
+  intro:"حياتي كلها اللي جايه ربنا اللي عالم نفسي ابسطك ازاي عشان انتي روح قلبي اللي مقدرش استغني عنها",
   facts:[["Birthday","26 December"],["Favourite colour","أبيض علي الأبيض"],["Favourite song","الصراحة اي أغنية بتحبيها"],["Her superpower","تلقائية وطيبة قلبها"],["Her smile","بتخلي كل حاجة حلوة"],["Her laugh","بتخلي كل حاجة مضحكة"]],
   reasons:[
     {title:"Your smile",text:"عليكي ابتسامة بجد بحبها اوي فيكي"},
