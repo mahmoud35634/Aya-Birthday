@@ -227,7 +227,7 @@ $('finaleTitle').textContent = SITE.finaleTitle;
 $('footer').textContent = SITE.footer + " ♥";
 // Card photo and the handwritten dates behind the text (change them here)
 const CARD_PHOTO = 'images/Dec-25/dec1.jpg';
-const CARD_DATES = ['30 . 11 . 2025', 'January 2026', 'June 2026', '26 . 12 . 2026'];
+const CARD_DATES = ['30 . 11 . 2025', '13 . 1 . 2026', '18 . 5 . 2026','4 . 6 . 2026','6 . 6 . 2026','4 . 12 . 2026', '26 . 12 . 2026'];
 $('letter').innerHTML = '<div class="card-dates" aria-hidden="true"></div><figure class="card-photo"><img alt="" loading="lazy"></figure><span class="to"></span><span class="body" dir="auto"></span><span class="sign"></span>';
 $('letter').querySelector('.card-photo img').src = CARD_PHOTO;
 CARD_DATES.forEach(d => { const s = document.createElement('span'); s.textContent = d; $('letter').querySelector('.card-dates').appendChild(s); });
