@@ -44,8 +44,13 @@ const SITE = {
   transitionVideo: "video/transition.mp4",
   finaleTitle: "One last thing, Aya…",
   cardTo: "My dearest Aya,",
-  letter: "Type what is in your heart here.\n\nYou can write many paragraphs. Leave an empty line between them.",
-  signature: "Forever yours, Your Name",
+  letter: `حم احم 🎤🎤
+اي حاجه هتتقال دلوقتي معتقدتش أنها ممكن تعبر عن واحد في الميه من اللي جوايا ليكي .
+كل سنة وانتي نور عيني اللي عايز اشوف بيه حياتي اللي جاية 🫂👀، كل سنة وانتي بنتي وحبيبتي واختي وصاحبتي🫂🫂👩‍❤️‍💋‍👨 ، كل سنة وانتي الحاجه اللي عرفت تطلع مني كل الحب ده .
+كل سنة وانتي طيبة يا حبيبتي و يارب دايما محققه كل اللي نفسك فيه وكل حاجه نفسنا فيها سوا مع بعض .
+بجد مفيش في حياتي واحده عرفت تسيطر علي قلبي بالطريقه دي بس انتي سيطرتي علي كل حاجه عقلي قبل قلبي مش هقدر اقول غير أما بحس اني عايز احس اني افك أو ابقي مبسوط انتي اول حاجه بفكر فيها واول واحده يومي مينفعش يكمل يومي غير بيها مش عارف اوصفلك احساسي وإحساس اني في حته منك بعيده عنك زي ما انتي سافرتي بس دايما الاسبوع ده كنت حاسس ان كان في حاجه في حياتي مش كامله. وعمري ما ف يوم من الايام زعلي منك في حاجه عمره ما خلاني افكر أننا ممكن منكملش ، كان دايما اي حاجه عشان تبقي حياتنا سوا حياه جميلة شبه ال ٣٩١ يوم اللي احنا سوا فيهم ولسا مستني العمر كله سوا واحنا معانا احلي اطفال واحلي عيلة معنديش شك فيكي واحد ف الميه انك مش انتي الزوجه اللي كنت أتمناها بالعكس مع مرور الوقت انتي غيرتي فيا وجه نظر في كل حاجه ليها علاقه باللي كنت عايزه بس انتي طلعتي احلي من اللي كان في دماغي .
+انتي اه عليكي طلعات اجارك الله بس هاخد مناعه منها .`,
+  signature: "Forever yours, HOOOUDAAA",
   footer: "Made with love, just for Aya",
 
   // --- NEW: creative extras ---
@@ -598,7 +603,7 @@ $('letterBtn').onclick=e=>{
     letterAudio.pause();
   }
 };
-function typeCard(){if(typed)return;typed=true;const el=$('letter').querySelector('.body');let i=0;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=SITE.letter;return;} (function next(){el.textContent=SITE.letter.slice(0,++i);if(i<SITE.letter.length)setTimeout(next,32);})();}
+function typeCard(){if(typed)return;typed=true;const el=$('letter').querySelector('.body');let i=0;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=SITE.letter;return;} (function next(){const chars=Array.from(SITE.letter);el.textContent=chars.slice(0,++i).join('');if(i<chars.length)setTimeout(next,32);})();}
 
 /* Video */
 if(SITE.video&&SITE.video.src){const v=$('finalVideo');v.src=SITE.video.src;if(SITE.video.poster)v.poster=SITE.video.poster;$('videoCap').textContent=SITE.video.caption||'';$('videoBox').hidden=false;v.onerror=()=>{$('videoBox').hidden=true;};let resume=null;v.onplay=()=>{resume=audios.find(a=>!a.paused)||null;document.querySelectorAll('video').forEach(other=>{if(other!==v)other.pause();});audios.forEach(a=>a.pause());};v.onpause=()=>{if(resume&&!v.seeking){resume.play().catch(()=>{});resume=null;}};}else $('videoBox').hidden=true;
