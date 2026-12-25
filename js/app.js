@@ -52,7 +52,7 @@ const SITE = {
   teaserOnFocus: false, // plays a few quiet seconds of your first chapter's song the moment she taps the password field
   teaserVolume: 0.22,
   teaserSeconds: 4000,
-  letterMusic: "music/medhat.mp3", // a quiet track that plays softly while the birthday letter is open. Leave "" to skip.
+  letterMusic: "music/letter-instrumental.mp3", // a quiet track that plays softly while the birthday letter is open. Leave "" to skip.
   letterMusicVolume: 0.3,
   onThisDayLead: "On this day, last year…", // shown on Home when today's month matches a chapter from exactly one year ago
   toBeContinuedText: "To be continued… there are so many more chapters we haven't written yet ♥"
@@ -115,33 +115,90 @@ const CHAPTERS = [
     {
     date: "May 2026", title: "شهر الانتظار", text: "من هنا معتبر نفسي علاقتنا طلعت رسمي فهمي نظمي للعيلة بعد مقابلات وانتظار كتير في فتره الجبس",
     photos: [
-      {src:"images/April-26/Cin.jpg",caption:"من أحلي الايام معاكى بعيدا عن أنها قبل الكسر بيوم  بس بحبه"},
-      {src:"images/April-26/Sushi.jpg",caption:"الأكل الحرام طعمه احلي من الشئ ده"},
-      {src:"images/April-26/tnmr.jpg",caption:"متنمره بس بحبك بعيدا بس كنت مبسوط انك كنتي موجوده"}
-
+      {src:"images/May-26/best.jpg",caption:"انا فاكر الصوره دي دي نفس الوقت كنت ببحاول اشوف حد يفكلي الجبس"},
+      {src:"images/May-26/best2.jpg",caption:"انا اول مره اشوف القمر في صوره من غير ما عيني توجعني"}
     ],
     music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
   },
     {
-    date: "Jun 2026", title: "اهااااااا هنا سأسكت طويلا , احتراما وتقديرا لهذا الجمال", text: "Write the story of April here.",
+    date: "Jun 2026", title: "اهااااااا هنا سأسكت طويلا , احتراما وتقديرا لهذا الجمال", text: "",
     photos: [
-      {src:"video/Jun-26/dbla.mp4",caption:"من أحلي الايام معاكى بعيدا عن أنها قبل الكسر بيوم  بس بحبه"},
-      {src:"images/April-26/Sushi.jpg",caption:"الاكل الحرام طعمه احلي من الشئ ده"},
-      {src:"images/April-26/tnmr.jpg",caption:"متنمره بس بحبك بعيدا بس كنت مبسوط انك كنتي موجوده"}
-
+      {src:"images/Jun-26/engage.jpg",caption : "اللحظه اللي ادركت بعديها ان انا عديت معاكي  بخطوات عمري لو تخيلت انها كانت بتحصل بالسرعه دي والتغيير المفاجأ اللي حسيت بيه بعديها مفيش احساس يوصف احساسي بيكي بعديها"},
+      {src:"images/Jun-26/gamil.jpg",caption:"مش مبالغة والله بس ده من احلي ايام حياتي "},
+      {src:"images/Jun-26/katb.jpg",caption:"كان تارجتي في الحياه واحنا كما علي وشك الخدوبة ان اعمل خطوبتي قبل كتب كتاب البني ادميت دول وكان الحمد لله "},
+     {src:"images/Jun-26/discuss.jpg",caption:"البني ادم بطبيعته اكتر حاجه بيبقي فرحان بيها يبقي فرحان لنجاحه بس بجد انا كان عندي كمية فرحة بيكي وبشغلك كأن انا اللي كان مشروعي عمري ما تخيلت اني افرح لحد غير يكده ساعتها عرفت انك انتي نفسي وروحي" }
     ],
     music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
   },
     {
-    date: "April 2026", title: "شهر الأفلمنات كلها والعوائق حرفيا", text: "Write the story of April here.",
+    date: "Jul 2026", title: "", text: "",
     photos: [
-      {src:"images/April-26/Cin.jpg",caption:"من أحلي الايام معاكى بعيدا عن أنها قبل الكسر بيوم  بس بحبه"},
-      {src:"images/April-26/Sushi.jpg",caption:"الاكل الحرام طعمه احلي من الشئ ده"},
-      {src:"images/April-26/tnmr.jpg",caption:"متنمره بس بحبك بعيدا بس كنت مبسوط انك كنتي موجوده"}
+      {src:"images/Jul-26/book.jpg",caption:"من احلي الصور اللي بحبها"},
+      {src:"images/Jul-26/she.jpg",caption:"ده الوش االوحيد اللي ليه الحق انه يخش في حياتي"},
+      {src:"images/Jul-26/shehab.jpg",caption:"اول احساس احسه ان بقي في شخص يهمني وحابب اخده معايا"},
+      {src:"images/Jul-26/qla3a.jpg",caption:"من الايام اللي حسيت فيها بإنبساطك باليوم"}
 
     ],
     music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
   },
+      {
+    date: "Aug 2026", title: "", text: "",
+    photos: [
+      {src:"images/Aug/ayaaa.jpg",caption:"تحففففففففففففففففففه"},
+      {src:"images/Aug/sea.jpg",caption:"معتقدتش اني في حاجه ممكن تبسطي غير وجودك جنبي بأبسط الاشياء"},
+      {src:"images/Aug/falki.jpg",caption:"مع كل سنده بحس بيها وبتبسط بده جدا بحس قد اي اللي معايا مش خايف مني افهمه غلط وده فعلا بحب وجودك جمبي وسندتك عليا"},
+      {src:"images/Aug/sea2.jpg",caption:"الصورة غريبة بس بحبها اوي"},
+   {src:"images/Aug/sanda.jpg",caption:"انا بحبك اوي يا حبيبي "},
+    ],
+    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+  },
+      {
+    date: "sep 2026", title: "", text: "",
+    photos: [
+      {src:"images/Sep/dress.jpg",caption:"والله زي القمر "},
+      {src:"images/Sep/flowers.jpg",caption:"ده بجد"},
+      {src:"images/Sep/grad.jpg",caption:"من الايام اللي حسستني انك مش حبيبي بس انتي كل حاجه بالنسبالي قد حسيت اني مبسوط كأن تخرجي بحبك"},
+      {src:"images/Sep/cairo.jpg",caption:"احساسي اليوم ده بيكي كان عالي اوي"},
+      {src:"images/Sep/eyes.jpg",caption:"العيون الوحيده اللي سامح انها تبص في حياتي"},
+  {src:"images/Sep/birth.jpg",caption:"شكرا علي حاجه في اليوم ده ومتضايقيش لحظه اني اعمل في احساس وحش ليكي اكيد مكنتش اقصد اذيكي بس انا فعلا بحبك اوي"}
+
+    ],
+    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+  },
+      {
+    date: "Oct 2026", title: "", text: "",
+    photos: [
+      {src:"images/Oct-26/sea2.jpg",caption:"من احلي الايام اللي بحبها"},
+      {src:"images/Oct-26/cinema.jpg",caption:"كل يوم معاكي بيبقي احلي من اللي قبله"},
+      {src:"images/Oct-26/aswan.jpg",caption:"هنا بنتي وحبيبتي كانت مسافره وبعيده عن قلبي"},
+      {src:"images/Oct-26/falki.jpg",caption:"العوده من بعد الغياب"}
+
+    ],
+    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+  },
+      {
+    date: "Nov 2026", title: "", text: "",
+    photos: [
+      {src:"images/Nov-26/green.jpg",caption:"من احلي الصور اللي بحبها"},
+      {src:"images/Nov-26/ayaa.jpg",caption:"تحققفففففففففففففففه"},
+      {src:"images/Nov-26/green2.jpg",caption:"لا بحبك  "}
+
+    ],
+    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+  },
+        {
+    date: "Dec 2026", title: "", text: "",
+    photos: [
+      {src:"images/Dec-26/key.jpg",caption:"احلي احساس حسيته كأني عملت حاجه صح في حياتي"},
+      {src:"images/Dec-26/cinema.jpg",caption:"بحب اشوفك يا حبيبي"},
+      {src:"images/Dec-26/doctor.jpg",caption:"بحبك اوي يا حبيبي"},
+      {src:"images/Dec-26/hob.jpg",caption:"من احلي الاوقات اللي قضيتها معاكي يا حبيبي"}
+
+
+    ],
+    music: {src:"music/اغنية وجع الهوي.mp3",title:"The song of that day"}
+  },
+  
   {
     date: "26 December 2026", title: "Today, your day", text: "Write about today here.",
     photos: [{src:"images/3-a.jpg",caption:""},{src:"images/3-b.jpg",caption:""}],
@@ -316,11 +373,119 @@ function makePhotoButton(ph,list,index){
   b.addEventListener('click',()=>openLB(list,index));
   return b;
 }
-CHAPTERS.forEach(c=>{
-  const sec=document.createElement('article');sec.className='chapter';
-  sec.innerHTML='<div class="date"><time></time><br><h3></h3></div><p class="story"></p><div class="gallery"></div><div class="player"><button class="icon-btn" aria-label="Play song">▶</button><div class="meta"><strong></strong><div class="bar" role="slider" aria-label="Song progress" tabindex="0"><i></i></div></div><span class="time" style="font-size:.8rem;color:var(--muted)">0:00</span></div>';
+
+/* NEW: swipeable, gesture-driven carousel used for each month's photos on the Story page.
+   Drag or swipe left/right (touch, mouse, or trackpad), use the arrow buttons, the dots,
+   or the left/right arrow keys. A single global resize listener (debounced with
+   requestAnimationFrame) keeps every open carousel correctly measured without attaching
+   a resize observer per chapter. */
+const carousels=[];
+let carouselResizeRAF=null;
+addEventListener('resize',()=>{
+  if(carouselResizeRAF)cancelAnimationFrame(carouselResizeRAF);
+  carouselResizeRAF=requestAnimationFrame(()=>carousels.forEach(fn=>fn()));
+});
+function initCarousel(root){
+  const track=root.querySelector('.carousel-track');
+  const slides=[...track.children];
+  if(!slides.length)return;
+  const viewport=root.querySelector('.carousel-viewport');
+  const dotsWrap=root.querySelector('.car-dots');
+  const prevBtn=root.querySelector('.car-prev');
+  const nextBtn=root.querySelector('.car-next');
+  const curEl=root.querySelector('.car-cur');
+
+  slides.forEach((_,i)=>{
+    const dot=document.createElement('button');
+    dot.type='button';dot.className='car-dot';
+    dot.setAttribute('aria-label','Go to photo '+(i+1));
+    dot.addEventListener('click',()=>goTo(i));
+    dotsWrap.appendChild(dot);
+  });
+  const dots=[...dotsWrap.children];
+
+  let index=0,dragging=false,dragged=false,startX=0,startY=0,axisLocked=null,pointerId=null;
+  let slideW=0,slideStep=0;
+
+  function measure(){
+    const r=slides[0].getBoundingClientRect();
+    slideW=r.width;
+    const gap=parseFloat(getComputedStyle(track).columnGap||getComputedStyle(track).gap)||0;
+    slideStep=slideW+gap;
+  }
+  function render(animate,dragDx){
+    track.style.transition=animate?'transform .45s cubic-bezier(.22,.9,.3,1)':'none';
+    const vw=viewport.getBoundingClientRect().width;
+    const centerOffset=(vw-slideW)/2;
+    track.style.transform=`translate3d(${centerOffset-index*slideStep+(dragDx||0)}px,0,0)`;
+    slides.forEach((s,i)=>{
+      const d=Math.abs(i-index);
+      s.style.opacity=d===0?'1':d===1?'.55':'.32';
+      s.style.transform=d===0?'scale(1)':'scale(.9)';
+    });
+    dots.forEach((d,i)=>d.classList.toggle('on',i===index));
+    if(curEl)curEl.textContent=index+1;
+    if(prevBtn)prevBtn.disabled=index<=0;
+    if(nextBtn)nextBtn.disabled=index>=slides.length-1;
+  }
+  function goTo(i){index=Math.max(0,Math.min(slides.length-1,i));render(true);}
+
+  if(prevBtn)prevBtn.addEventListener('click',()=>goTo(index-1));
+  if(nextBtn)nextBtn.addEventListener('click',()=>goTo(index+1));
+
+  viewport.addEventListener('pointerdown',e=>{
+    if(e.target.closest('video')||e.button===2)return;
+    dragging=true;dragged=false;axisLocked=null;
+    startX=e.clientX;startY=e.clientY;pointerId=e.pointerId;
+    measure();
+  });
+  viewport.addEventListener('pointermove',e=>{
+    if(!dragging||e.pointerId!==pointerId)return;
+    const dx=e.clientX-startX,dy=e.clientY-startY;
+    if(axisLocked===null&&(Math.abs(dx)>6||Math.abs(dy)>6)){axisLocked=Math.abs(dx)>Math.abs(dy)?'x':'y';}
+    if(axisLocked!=='x')return;
+    if(Math.abs(dx)>4)dragged=true;
+    e.preventDefault();
+    try{viewport.setPointerCapture(pointerId);}catch(_){}
+    render(false,dx);
+  },{passive:false});
+  function endDrag(e){
+    if(!dragging)return;dragging=false;
+    if(axisLocked==='x'){
+      const dx=(e.clientX??startX)-startX;
+      if(Math.abs(dx)>slideStep*0.18)index=dx<0?Math.min(slides.length-1,index+1):Math.max(0,index-1);
+    }
+    render(true);
+    setTimeout(()=>{dragged=false;},30);
+  }
+  viewport.addEventListener('pointerup',endDrag);
+  viewport.addEventListener('pointercancel',endDrag);
+  // Swallow the click that follows a drag so it doesn't also open the lightbox.
+  viewport.addEventListener('click',e=>{if(dragged){e.preventDefault();e.stopPropagation();}},true);
+
+  viewport.tabIndex=0;
+  viewport.setAttribute('role','region');
+  viewport.setAttribute('aria-roledescription','carousel');
+  viewport.addEventListener('keydown',e=>{
+    if(e.key==='ArrowLeft'){e.preventDefault();goTo(index-1);}
+    else if(e.key==='ArrowRight'){e.preventDefault();goTo(index+1);}
+  });
+
+  measure();render(false);
+  carousels.push(()=>{measure();render(false);});
+}
+
+const monthTabs=$('monthTabs'),tabButtons=[];
+CHAPTERS.forEach((c,ci)=>{
+  const sec=document.createElement('article');sec.className='chapter';sec.dataset.idx=ci;
+  sec.innerHTML='<div class="date"><time></time><br><h3></h3></div><p class="story"></p><div class="carousel"><div class="carousel-viewport"><div class="carousel-track"></div></div><button type="button" class="icon-btn car-nav car-prev" aria-label="Previous photo">‹</button><button type="button" class="icon-btn car-nav car-next" aria-label="Next photo">›</button><div class="car-dots"></div><div class="car-count"><span class="car-cur">1</span> / <span class="car-total"></span></div></div><div class="player"><button class="icon-btn" aria-label="Play song">▶</button><div class="meta"><strong></strong><div class="bar" role="slider" aria-label="Song progress" tabindex="0"><i></i></div></div><span class="time" style="font-size:.8rem;color:var(--muted)">0:00</span></div>';
   sec.querySelector('time').textContent=c.date;sec.querySelector('h3').textContent=c.title;sec.querySelector('.story').textContent=c.text;
-  const gal=sec.querySelector('.gallery'),list=c.photos||[];list.forEach((ph,pi)=>gal.appendChild(makePhotoButton(ph,list,pi)));
+  const track=sec.querySelector('.carousel-track'),list=c.photos||[];
+  list.forEach((ph,pi)=>{const el=makePhotoButton(ph,list,pi);el.classList.add('slide');track.appendChild(el);});
+  const carousel=sec.querySelector('.carousel');
+  carousel.querySelector('.car-total').textContent=list.length;
+  if(list.length<=1)carousel.classList.add('single');
+  if(list.length)initCarousel(carousel);else carousel.remove();
   const player=sec.querySelector('.player');
   if(c.music&&c.music.src){
     const a=new Audio(c.music.src);a.preload='none';a.loop=true;audios.push(a);sec._audio=a;
@@ -332,6 +497,15 @@ CHAPTERS.forEach(c=>{
     bar.onkeydown=e=>{if((e.key==='ArrowRight'||e.key==='ArrowLeft')&&a.duration){e.preventDefault();a.currentTime=Math.max(0,Math.min(a.duration,a.currentTime+(e.key==='ArrowRight'?5:-5)));}};
   }else player.remove();
   $('timeline').appendChild(sec);
+
+  if(monthTabs){
+    const tab=document.createElement('button');
+    tab.type='button';tab.className='month-tab'+(ci===0?' on':'');
+    tab.textContent=c.date;
+    tab.addEventListener('click',()=>sec.scrollIntoView({behavior:'smooth',block:'start'}));
+    monthTabs.appendChild(tab);
+    tabButtons.push(tab);
+  }
 });
 
 /* NEW: closing "to be continued" card, right after the last real chapter */
@@ -344,6 +518,21 @@ CHAPTERS.forEach(c=>{
 })();
 
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');}),{threshold:.15});document.querySelectorAll('.chapter').forEach(el=>observer.observe(el));
+
+/* NEW: keeps the month-tabs bar in sync with whichever chapter is centred in view,
+   independent of the fade-in observer above (different threshold/rootMargin so the
+   "current month" highlight tracks the middle of the viewport rather than first touch). */
+if(monthTabs&&tabButtons.length){
+  const tabObserver=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting)return;
+      const idx=e.target.dataset.idx;
+      if(idx===undefined)return;
+      tabButtons.forEach((t,i)=>t.classList.toggle('on',String(i)===idx));
+    });
+  },{rootMargin:'-45% 0px -45% 0px',threshold:0});
+  document.querySelectorAll('#timeline .chapter[data-idx]').forEach(el=>tabObserver.observe(el));
+}
 
 /* Chapter music plays only after the visitor presses its play button. */
 
@@ -532,5 +721,15 @@ const cv=$('hearts'),cx=cv.getContext('2d');let W,H,parts=[];const resize=()=>{W
 function spawn(x,y,burstMode){parts.push({x,y,s:8+Math.random()*14,vx:burstMode?(Math.random()-.5)*7:(Math.random()-.5)*.3,vy:burstMode?-Math.random()*7-1:-(.3+Math.random()*.6),a:burstMode?1:.15+Math.random()*.25,life:burstMode?120:Infinity,burst:burstMode,c:colors[Math.floor(Math.random()*colors.length)]});}
 function burst(x,y,n){for(let i=0;i<n;i++)spawn(x,y,true);}
 function heart(p){cx.save();cx.translate(p.x,p.y);cx.scale(p.s/20,p.s/20);cx.globalAlpha=p.a;cx.fillStyle=p.c;cx.beginPath();cx.moveTo(0,6);cx.bezierCurveTo(-14,-4,-8,-16,0,-8);cx.bezierCurveTo(8,-16,14,-4,0,6);cx.fill();cx.restore();}
-function loop(){cx.clearRect(0,0,W,H);if(parts.length<22&&Math.random()<.03)spawn(Math.random()*W,H+20,false);parts=parts.filter(p=>p.y>-30&&p.life>0);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.burst){p.vy+=.15;p.life--;p.a=Math.max(0,p.life/120);}heart(p);});requestAnimationFrame(loop);}
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)loop();
+const maxAmbientHearts=matchMedia('(max-width:640px)').matches?14:22;
+let heartsRAF=null;
+function loop(){cx.clearRect(0,0,W,H);if(parts.length<maxAmbientHearts&&Math.random()<.03)spawn(Math.random()*W,H+20,false);parts=parts.filter(p=>p.y>-30&&p.life>0);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.burst){p.vy+=.15;p.life--;p.a=Math.max(0,p.life/120);}heart(p);});heartsRAF=requestAnimationFrame(loop);}
+const heartsReduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!heartsReduceMotion)heartsRAF=requestAnimationFrame(loop);
+// Pause the canvas animation while the tab is hidden — nothing is visibly lost, and it
+// stops burning CPU/battery in a background tab, which was the biggest ongoing cost on the page.
+document.addEventListener('visibilitychange',()=>{
+  if(heartsReduceMotion)return;
+  if(document.hidden){if(heartsRAF){cancelAnimationFrame(heartsRAF);heartsRAF=null;}}
+  else if(!heartsRAF){heartsRAF=requestAnimationFrame(loop);}
+});
